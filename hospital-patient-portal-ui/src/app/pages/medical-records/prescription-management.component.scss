@@ -1,0 +1,35 @@
+.page-header {
+  margin-bottom: 1rem;
+
+  h1 {
+    margin: 0.5rem 0 0;
+    color: #1565c0;
+  }
+
+  .subtitle {
+    margin: 0.25rem 0 0;
+    color: #546e7a;
+  }
+}
+
+.form-card {
+  margin-bottom: 1rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.5rem;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.empty {
+  color: #78909c;
+}
+
+table {
+  width: 100%;
+}

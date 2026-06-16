@@ -1,0 +1,91 @@
+<div class="page-header">
+  <h1>Appointments</h1>
+</div>
+
+<div class="filters">
+  <mat-form-field appearance="outline">
+    <mat-label>Search</mat-label>
+    <input matInput [ngModel]="searchTerm()" (ngModelChange)="onSearch($event)" placeholder="Doctor, patient, status..." />
+    <mat-icon matPrefix>search</mat-icon>
+  </mat-form-field>
+  <mat-form-field appearance="outline">
+    <mat-label>Status</mat-label>
+    <mat-select [value]="statusFilter()" (selectionChange)="onStatusFilter($event.value)">
+      @for (s of statuses; track s) {
+        <mat-option [value]="s">{{ s }}</mat-option>
+      }
+    </mat-select>
+  </mat-form-field>
+</div>
+
+<div class="table-container">
+  <table mat-table [dataSource]="pagedAppointments()">
+    @if (auth.isAdmin()) {
+      <ng-container matColumnDef="patientName">
+        <th mat-header-cell *matHeaderCellDef>Patient</th>
+        <td mat-cell *matCellDef="let row">{{ row.patientName }}</td>
+      </ng-container>
+    }
+    <ng-container matColumnDef="doctorName">
+      <th mat-header-cell *matHeaderCellDef>Doctor</th>
+      <td mat-cell *matCellDef="let row">{{ row.doctorName }}</td>
+    </ng-container>
+    <ng-container matColumnDef="appointmentDate">
+      <th mat-header-cell *matHeaderCellDef>Date</th>
+      <td mat-cell *matCellDef="let row">{{ row.appointmentDate | date: 'medium' }}</td>
+    </ng-container>
+    <ng-container matColumnDef="status">
+      <th mat-header-cell *matHeaderCellDef>Status</th>
+      <td mat-cell *matCellDef="let row">
+        <span class="status-badge" [class]="row.status.toLowerCase()">{{ row.status }}</span>
+      </td>
+    </ng-container>
+    <ng-container matColumnDef="payment">
+      <th mat-header-cell *matHeaderCellDef>Payment</th>
+      <td mat-cell *matCellDef="let row">
+        @if (row.paymentStatus === 'Paid') {
+          <span class="status-badge approved">Paid</span>
+        } @else if (canPay(row)) {
+          <button mat-stroked-button color="primary" (click)="payWithVNPay(row.id)">
+            VNPay
+          </button>
+        } @else {
+          <span class="muted">{{ row.paymentStatus || 'Unpaid' }}</span>
+        }
+      </td>
+    </ng-container>
+    <ng-container matColumnDef="actions">
+      <th mat-header-cell *matHeaderCellDef>Actions</th>
+      <td mat-cell *matCellDef="let row">
+        <button mat-icon-button (click)="viewDetails(row)" title="View">
+          <mat-icon>visibility</mat-icon>
+        </button>
+        <button mat-icon-button (click)="viewHistory(row)" title="History">
+          <mat-icon>history</mat-icon>
+        </button>
+        @if (auth.isAdmin() && row.status === 'Pending') {
+          <button mat-icon-button color="primary" (click)="approve(row.id)" title="Approve">
+            <mat-icon>check</mat-icon>
+          </button>
+          <button mat-icon-button color="warn" (click)="reject(row.id)" title="Reject">
+            <mat-icon>close</mat-icon>
+          </button>
+        }
+        @if (!auth.isAdmin() && row.status === 'Pending') {
+          <button mat-icon-button color="warn" (click)="cancel(row.id)" title="Cancel">
+            <mat-icon>cancel</mat-icon>
+          </button>
+        }
+      </td>
+    </ng-container>
+    <tr mat-header-row *matHeaderRowDef="displayedColumns()"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns()"></tr>
+  </table>
+  <mat-paginator
+    [length]="filteredAppointments().length"
+    [pageSize]="pageSize()"
+    [pageIndex]="pageIndex()"
+    [pageSizeOptions]="[5, 10, 25]"
+    (page)="onPage($event)">
+  </mat-paginator>
+</div>

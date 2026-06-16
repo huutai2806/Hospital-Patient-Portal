@@ -1,0 +1,145 @@
+<section class="welcome">
+  <div>
+    <h1 class="hpp-page-title">Welcome, {{ auth.currentUser()?.fullName }}</h1>
+    <p class="subtitle">Healthcare overview at a glance</p>
+  </div>
+</section>
+
+<div class="stats-grid">
+  @if (auth.isAdmin()) {
+    <div class="hpp-stat-card">
+      <mat-icon>groups</mat-icon>
+      <div><h3>{{ stats()?.totalPatients ?? 0 }}</h3><p>Total Patients</p></div>
+    </div>
+    <div class="hpp-stat-card">
+      <mat-icon>medical_services</mat-icon>
+      <div><h3>{{ stats()?.totalDoctors ?? 0 }}</h3><p>Total Doctors</p></div>
+    </div>
+    <div class="hpp-stat-card">
+      <mat-icon>today</mat-icon>
+      <div><h3>{{ stats()?.todaysAppointments ?? 0 }}</h3><p>Appointments Today</p></div>
+    </div>
+    <div class="hpp-stat-card accent">
+      <mat-icon>payments</mat-icon>
+      <div><h3>{{ formatCurrency(stats()?.monthlyRevenue ?? 0) }}</h3><p>Monthly Revenue</p></div>
+    </div>
+  } @else if (auth.isDoctor()) {
+    <div class="hpp-stat-card">
+      <mat-icon>groups</mat-icon>
+      <div><h3>{{ stats()?.totalPatients ?? 0 }}</h3><p>Total Patients</p></div>
+    </div>
+    <div class="hpp-stat-card">
+      <mat-icon>today</mat-icon>
+      <div><h3>{{ stats()?.todaysAppointments ?? 0 }}</h3><p>Today's Appointments</p></div>
+    </div>
+    <div class="hpp-stat-card">
+      <mat-icon>folder_shared</mat-icon>
+      <div><h3>{{ stats()?.medicalRecordsCreated ?? 0 }}</h3><p>Medical Records</p></div>
+    </div>
+    <div class="hpp-stat-card pending">
+      <mat-icon>pending_actions</mat-icon>
+      <div><h3>{{ stats()?.pendingCases ?? 0 }}</h3><p>Pending Cases</p></div>
+    </div>
+  } @else {
+    <div class="hpp-stat-card">
+      <mat-icon>event_upcoming</mat-icon>
+      <div><h3>{{ stats()?.upcomingAppointments ?? 0 }}</h3><p>Upcoming Appointments</p></div>
+    </div>
+    <div class="hpp-stat-card">
+      <mat-icon>healing</mat-icon>
+      <div><h3>{{ stats()?.activeTreatments ?? 0 }}</h3><p>Active Treatments</p></div>
+    </div>
+    <div class="hpp-stat-card">
+      <mat-icon>medication</mat-icon>
+      <div><h3>{{ stats()?.currentPrescriptions ?? 0 }}</h3><p>Prescriptions</p></div>
+    </div>
+    <div class="hpp-stat-card">
+      <mat-icon>science</mat-icon>
+      <div><h3>{{ stats()?.labReportsCount ?? 0 }}</h3><p>Lab Reports</p></div>
+    </div>
+  }
+</div>
+
+@if (stats()) {
+  <div class="charts-grid">
+  <mat-card class="chart-card hpp-card">
+    <h2>Appointment Status</h2>
+    <div class="bar-chart">
+      @for (item of stats()!.statusCounts; track item.status) {
+        <div class="bar-group">
+          <div class="bar-track"><div class="bar-fill" [class]="item.status.toLowerCase()" [style.height]="statusBarHeight(item.count)"></div></div>
+          <span class="bar-label">{{ item.status }}</span>
+          <span class="bar-value">{{ item.count }}</span>
+        </div>
+      }
+    </div>
+  </mat-card>
+
+  <mat-card class="chart-card hpp-card">
+    <h2>Monthly Bookings</h2>
+    <div class="bar-chart">
+      @for (item of stats()!.monthlyTrend; track item.month) {
+        <div class="bar-group">
+          <div class="bar-track"><div class="bar-fill month" [style.height]="monthBarHeight(item.total)"></div></div>
+          <span class="bar-label">{{ item.month }}</span>
+          <span class="bar-value">{{ item.total }}</span>
+        </div>
+      }
+    </div>
+  </mat-card>
+
+  @if (stats()!.diseaseStatistics.length > 0) {
+    <mat-card class="chart-card hpp-card full-width">
+      <h2>Disease Statistics</h2>
+      <div class="disease-list">
+        @for (item of stats()!.diseaseStatistics; track item.diseaseName) {
+          <div class="disease-item">
+            <span>{{ item.diseaseName }}</span>
+            <div class="disease-bar"><div [style.width.%]="diseaseWidth(item.count)"></div></div>
+            <strong>{{ item.count }}</strong>
+          </div>
+        }
+      </div>
+    </mat-card>
+  }
+  </div>
+}
+
+<div class="bottom-grid">
+  <mat-card class="recent-card hpp-card">
+    <h2>Recent Appointments</h2>
+    @if (appointments().length === 0) {
+      <p class="empty">No appointments yet.</p>
+    } @else {
+      <ul>
+        @for (item of appointments().slice(0, 5); track item.id) {
+          <li>
+            <span>{{ item.doctorName }}</span>
+            <span class="muted">{{ item.doctorSpecialty }}</span>
+            <span>{{ item.appointmentDate | date: 'medium' }}</span>
+            <span class="status" [class]="item.status.toLowerCase()">{{ item.status }}</span>
+          </li>
+        }
+      </ul>
+    }
+  </mat-card>
+
+  <mat-card class="recent-card hpp-card">
+    <h2>Recent Activities</h2>
+    @if ((stats()?.recentActivities?.length ?? 0) === 0) {
+      <p class="empty">No recent activities.</p>
+    } @else {
+      <ul class="activity-list">
+        @for (item of stats()!.recentActivities; track item.title + item.createdAt) {
+          <li>
+            <div>
+              <strong>{{ item.title }}</strong>
+              <p>{{ item.description }}</p>
+            </div>
+            <small>{{ item.createdAt | date: 'short' }}</small>
+          </li>
+        }
+      </ul>
+    }
+  </mat-card>
+</div>

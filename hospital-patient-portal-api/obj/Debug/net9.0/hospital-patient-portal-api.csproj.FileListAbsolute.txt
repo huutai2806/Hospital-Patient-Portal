@@ -1,0 +1,339 @@
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.csproj.AssemblyReference.cache
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.GeneratedMSBuildEditorConfig.editorconfig
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.AssemblyInfoInputs.cache
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.AssemblyInfo.cs
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.csproj.CoreCompileInputs.cache
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.MvcApplicationPartsAssemblyInfo.cs
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.MvcApplicationPartsAssemblyInfo.cache
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\appsettings.Development.json
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\appsettings.json
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.staticwebassets.endpoints.json
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.exe
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.deps.json
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.runtimeconfig.json
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.pdb
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\AutoMapper.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Azure.Core.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Azure.Identity.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\BCrypt-Net-Next.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Humanizer.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Mono.TextTemplating.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.ClientModel.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.CodeDom.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Composition.Convention.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Composition.Hosting.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Composition.Runtime.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Composition.TypedParts.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Drawing.Common.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Formats.Asn1.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Memory.Data.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Runtime.Caching.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Security.Permissions.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Text.Json.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Windows.Extensions.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\scopedcss\bundle\hospital-patient-portal-api.styles.css
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\staticwebassets.build.json
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\staticwebassets.build.json.cache
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\staticwebassets.development.json
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital.6A40C889.Up2Date
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\refint\hospital-patient-portal-api.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.pdb
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.genruntimeconfig.cache
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\ref\hospital-patient-portal-api.dll
+F:\Hospital Patient Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.sourcelink.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\appsettings.Development.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\appsettings.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.staticwebassets.endpoints.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.exe
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.deps.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.runtimeconfig.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.pdb
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\AutoMapper.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Azure.Core.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Azure.Identity.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\BCrypt-Net-Next.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Humanizer.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.ClientModel.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.CodeDom.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.csproj.AssemblyReference.cache
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.AssemblyInfoInputs.cache
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.AssemblyInfo.cs
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.csproj.CoreCompileInputs.cache
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.MvcApplicationPartsAssemblyInfo.cs
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.MvcApplicationPartsAssemblyInfo.cache
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.sourcelink.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\scopedcss\bundle\hospital-patient-portal-api.styles.css
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\staticwebassets.build.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\staticwebassets.development.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital.6A40C889.Up2Date
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\refint\hospital-patient-portal-api.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.pdb
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\hospital-patient-portal-api.genruntimeconfig.cache
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\obj\Debug\net9.0\ref\hospital-patient-portal-api.dll
+C:\Hospital-Patient-Portal\Hospital-Patient-Portal\hospital-patient-portal-api\bin\Debug\net9.0\hospital-patient-portal-api.staticwebassets.runtime.json

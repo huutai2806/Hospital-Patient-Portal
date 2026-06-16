@@ -1,0 +1,64 @@
+<mat-card class="form-card">
+  <mat-card-header>
+    <mat-card-title>New Medical Record</mat-card-title>
+    <mat-card-subtitle>Create a patient medical record</mat-card-subtitle>
+  </mat-card-header>
+  <mat-card-content>
+    <form [formGroup]="form" (ngSubmit)="submit()">
+      @if (auth.isAdmin()) {
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Patient</mat-label>
+          <mat-select formControlName="patientId">
+            @for (patient of patients(); track patient.id) {
+              <mat-option [value]="patient.id">
+                {{ patient.fullName }} — {{ patient.email }}
+              </mat-option>
+            }
+          </mat-select>
+          @if (form.controls.patientId.invalid && form.controls.patientId.touched) {
+            <mat-error>Please select a patient</mat-error>
+          }
+        </mat-form-field>
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Doctor</mat-label>
+          <mat-select formControlName="doctorId">
+            @for (doctor of doctors(); track doctor.id) {
+              <mat-option [value]="doctor.id">
+                {{ doctor.fullName }} — {{ doctor.specialty }}
+              </mat-option>
+            }
+          </mat-select>
+          @if (form.controls.doctorId.invalid && form.controls.doctorId.touched) {
+            <mat-error>Please select a doctor</mat-error>
+          }
+        </mat-form-field>
+      }
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Disease Name</mat-label>
+        <input matInput formControlName="diseaseName" />
+        @if (form.controls.diseaseName.invalid && form.controls.diseaseName.touched) {
+          <mat-error>Disease name is required</mat-error>
+        }
+      </mat-form-field>
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Symptoms</mat-label>
+        <textarea matInput rows="3" formControlName="symptoms"></textarea>
+      </mat-form-field>
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Diagnosis</mat-label>
+        <textarea matInput rows="3" formControlName="diagnosis"></textarea>
+      </mat-form-field>
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Treatment Plan</mat-label>
+        <textarea matInput rows="3" formControlName="treatmentPlan"></textarea>
+      </mat-form-field>
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Notes (optional)</mat-label>
+        <textarea matInput rows="2" formControlName="notes"></textarea>
+      </mat-form-field>
+      <button mat-flat-button color="primary" type="submit" [disabled]="form.invalid || loading()">
+        Create Medical Record
+      </button>
+    </form>
+  </mat-card-content>
+</mat-card>

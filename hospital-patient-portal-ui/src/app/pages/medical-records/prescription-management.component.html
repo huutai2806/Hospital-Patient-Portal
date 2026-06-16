@@ -1,0 +1,95 @@
+@if (record(); as r) {
+  <div class="page-header">
+    <div>
+      <a mat-button [routerLink]="['/medical-records', r.id]">
+        <mat-icon>arrow_back</mat-icon>
+        Back to Record
+      </a>
+      <h1>Prescriptions — {{ r.diseaseName }}</h1>
+      <p class="subtitle">{{ r.patientName }}</p>
+    </div>
+  </div>
+
+  @if (auth.canManageMedicalRecords()) {
+    <mat-card class="form-card">
+      <mat-card-header>
+        <mat-card-title>Add Prescription</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <form [formGroup]="form" (ngSubmit)="submit()">
+          <div class="form-grid">
+            <mat-form-field appearance="outline">
+              <mat-label>Medicine Name</mat-label>
+              <input matInput formControlName="medicineName" />
+            </mat-form-field>
+            <mat-form-field appearance="outline">
+              <mat-label>Dosage</mat-label>
+              <input matInput formControlName="dosage" />
+            </mat-form-field>
+            <mat-form-field appearance="outline">
+              <mat-label>Frequency</mat-label>
+              <input matInput formControlName="frequency" />
+            </mat-form-field>
+            <mat-form-field appearance="outline">
+              <mat-label>Duration</mat-label>
+              <input matInput formControlName="duration" />
+            </mat-form-field>
+          </div>
+          <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Instructions</mat-label>
+            <textarea matInput rows="2" formControlName="instructions"></textarea>
+          </mat-form-field>
+          <button mat-flat-button color="primary" type="submit" [disabled]="form.invalid || loading()">
+            Add Prescription
+          </button>
+        </form>
+      </mat-card-content>
+    </mat-card>
+  }
+
+  <mat-card>
+    <mat-card-header>
+      <mat-card-title>Current Prescriptions</mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      @if (prescriptions().length === 0) {
+        <p class="empty">No prescriptions yet.</p>
+      } @else {
+        <table mat-table [dataSource]="prescriptions()">
+          <ng-container matColumnDef="medicineName">
+            <th mat-header-cell *matHeaderCellDef>Medicine</th>
+            <td mat-cell *matCellDef="let row">{{ row.medicineName }}</td>
+          </ng-container>
+          <ng-container matColumnDef="dosage">
+            <th mat-header-cell *matHeaderCellDef>Dosage</th>
+            <td mat-cell *matCellDef="let row">{{ row.dosage }}</td>
+          </ng-container>
+          <ng-container matColumnDef="frequency">
+            <th mat-header-cell *matHeaderCellDef>Frequency</th>
+            <td mat-cell *matCellDef="let row">{{ row.frequency }}</td>
+          </ng-container>
+          <ng-container matColumnDef="duration">
+            <th mat-header-cell *matHeaderCellDef>Duration</th>
+            <td mat-cell *matCellDef="let row">{{ row.duration }}</td>
+          </ng-container>
+          <ng-container matColumnDef="instructions">
+            <th mat-header-cell *matHeaderCellDef>Instructions</th>
+            <td mat-cell *matCellDef="let row">{{ row.instructions || '—' }}</td>
+          </ng-container>
+          <ng-container matColumnDef="actions">
+            <th mat-header-cell *matHeaderCellDef></th>
+            <td mat-cell *matCellDef="let row">
+              @if (auth.isAdmin()) {
+                <button mat-icon-button color="warn" (click)="deletePrescription(row.id)">
+                  <mat-icon>delete</mat-icon>
+                </button>
+              }
+            </td>
+          </ng-container>
+          <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+          <tr mat-row *matRowDef="let row; columns: displayedColumns"></tr>
+        </table>
+      }
+    </mat-card-content>
+  </mat-card>
+}

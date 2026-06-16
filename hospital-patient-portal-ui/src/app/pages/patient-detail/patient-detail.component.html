@@ -1,0 +1,185 @@
+@if (profile(); as p) {
+  <div class="page-header">
+    <h1>{{ p.fullName }}</h1>
+    <p class="subtitle">Patient Health Overview</p>
+  </div>
+
+  <div class="grid">
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>Personal Information</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <dl>
+          <dt>Email</dt>
+          <dd>{{ p.email }}</dd>
+          <dt>Date of Birth</dt>
+          <dd>{{ p.dateOfBirth | date: 'mediumDate' }}</dd>
+          <dt>Gender</dt>
+          <dd>{{ p.gender }}</dd>
+          <dt>Phone</dt>
+          <dd>{{ p.phone || '—' }}</dd>
+          <dt>Address</dt>
+          <dd>{{ p.address || '—' }}</dd>
+          <dt>Blood Group</dt>
+          <dd>{{ p.bloodGroup || '—' }}</dd>
+          <dt>Allergies</dt>
+          <dd>{{ p.allergies || '—' }}</dd>
+          <dt>Chronic Diseases</dt>
+          <dd>{{ p.chronicDiseases || '—' }}</dd>
+        </dl>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>Diagnosed Diseases</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        @if (diagnosedDiseases().length === 0) {
+          <p class="empty">No diagnosed diseases.</p>
+        } @else {
+          <ul class="disease-list">
+            @for (disease of diagnosedDiseases(); track disease) {
+              <li>{{ disease }}</li>
+            }
+          </ul>
+        }
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="full-width">
+      <mat-card-header>
+        <mat-card-title>Medical History</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        @if (medicalRecords().length === 0) {
+          <p class="empty">No medical records yet.</p>
+        } @else {
+          <table mat-table [dataSource]="medicalRecords()">
+            <ng-container matColumnDef="diseaseName">
+              <th mat-header-cell *matHeaderCellDef>Disease</th>
+              <td mat-cell *matCellDef="let row">{{ row.diseaseName }}</td>
+            </ng-container>
+            <ng-container matColumnDef="doctorName">
+              <th mat-header-cell *matHeaderCellDef>Doctor</th>
+              <td mat-cell *matCellDef="let row">{{ row.doctorName }}</td>
+            </ng-container>
+            <ng-container matColumnDef="diagnosis">
+              <th mat-header-cell *matHeaderCellDef>Diagnosis</th>
+              <td mat-cell *matCellDef="let row">{{ row.diagnosis }}</td>
+            </ng-container>
+            <ng-container matColumnDef="createdAt">
+              <th mat-header-cell *matHeaderCellDef>Date</th>
+              <td mat-cell *matCellDef="let row">{{ row.createdAt | date: 'mediumDate' }}</td>
+            </ng-container>
+            <ng-container matColumnDef="actions">
+              <th mat-header-cell *matHeaderCellDef></th>
+              <td mat-cell *matCellDef="let row">
+                <a mat-icon-button [routerLink]="['/medical-records', row.id]">
+                  <mat-icon>visibility</mat-icon>
+                </a>
+              </td>
+            </ng-container>
+            <tr mat-header-row *matHeaderRowDef="recordColumns"></tr>
+            <tr mat-row *matRowDef="let row; columns: recordColumns"></tr>
+          </table>
+        }
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="full-width">
+      <mat-card-header>
+        <mat-card-title>Prescriptions</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        @if (allPrescriptions().length === 0) {
+          <p class="empty">No prescriptions.</p>
+        } @else {
+          <table mat-table [dataSource]="allPrescriptions()">
+            <ng-container matColumnDef="medicineName">
+              <th mat-header-cell *matHeaderCellDef>Medicine</th>
+              <td mat-cell *matCellDef="let row">{{ row.medicineName }}</td>
+            </ng-container>
+            <ng-container matColumnDef="dosage">
+              <th mat-header-cell *matHeaderCellDef>Dosage</th>
+              <td mat-cell *matCellDef="let row">{{ row.dosage }}</td>
+            </ng-container>
+            <ng-container matColumnDef="frequency">
+              <th mat-header-cell *matHeaderCellDef>Frequency</th>
+              <td mat-cell *matCellDef="let row">{{ row.frequency }}</td>
+            </ng-container>
+            <ng-container matColumnDef="duration">
+              <th mat-header-cell *matHeaderCellDef>Duration</th>
+              <td mat-cell *matCellDef="let row">{{ row.duration }}</td>
+            </ng-container>
+            <tr mat-header-row *matHeaderRowDef="prescriptionColumns"></tr>
+            <tr mat-row *matRowDef="let row; columns: prescriptionColumns"></tr>
+          </table>
+        }
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="full-width">
+      <mat-card-header>
+        <mat-card-title>Lab Results</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        @if (allLabResults().length === 0) {
+          <p class="empty">No lab results.</p>
+        } @else {
+          <table mat-table [dataSource]="allLabResults()">
+            <ng-container matColumnDef="testName">
+              <th mat-header-cell *matHeaderCellDef>Test</th>
+              <td mat-cell *matCellDef="let row">{{ row.testName }}</td>
+            </ng-container>
+            <ng-container matColumnDef="result">
+              <th mat-header-cell *matHeaderCellDef>Result</th>
+              <td mat-cell *matCellDef="let row">{{ row.result }}</td>
+            </ng-container>
+            <ng-container matColumnDef="referenceRange">
+              <th mat-header-cell *matHeaderCellDef>Reference</th>
+              <td mat-cell *matCellDef="let row">{{ row.referenceRange }}</td>
+            </ng-container>
+            <ng-container matColumnDef="testDate">
+              <th mat-header-cell *matHeaderCellDef>Date</th>
+              <td mat-cell *matCellDef="let row">{{ row.testDate | date: 'mediumDate' }}</td>
+            </ng-container>
+            <tr mat-header-row *matHeaderRowDef="labColumns"></tr>
+            <tr mat-row *matRowDef="let row; columns: labColumns"></tr>
+          </table>
+        }
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="full-width">
+      <mat-card-header>
+        <mat-card-title>Appointment History</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        @if (appointments().length === 0) {
+          <p class="empty">No appointments.</p>
+        } @else {
+          <table mat-table [dataSource]="appointments()">
+            <ng-container matColumnDef="doctorName">
+              <th mat-header-cell *matHeaderCellDef>Doctor</th>
+              <td mat-cell *matCellDef="let row">{{ row.doctorName }}</td>
+            </ng-container>
+            <ng-container matColumnDef="appointmentDate">
+              <th mat-header-cell *matHeaderCellDef>Date</th>
+              <td mat-cell *matCellDef="let row">{{ row.appointmentDate | date: 'medium' }}</td>
+            </ng-container>
+            <ng-container matColumnDef="status">
+              <th mat-header-cell *matHeaderCellDef>Status</th>
+              <td mat-cell *matCellDef="let row">
+                <span class="status-badge" [class]="row.status.toLowerCase()">{{ row.status }}</span>
+              </td>
+            </ng-container>
+            <tr mat-header-row *matHeaderRowDef="appointmentColumns"></tr>
+            <tr mat-row *matRowDef="let row; columns: appointmentColumns"></tr>
+          </table>
+        }
+      </mat-card-content>
+    </mat-card>
+  </div>
+}

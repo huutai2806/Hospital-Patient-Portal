@@ -1,0 +1,118 @@
+/* ============================================================================
+   CRITICAL: Import Order
+   - Tailwind base/components/utilities FIRST (handles HTML element resets)
+   - Angular Material SECOND (its CSS overrides Tailwind's preflight)
+   - Custom styles LAST (your overrides win the cascade)
+   ============================================================================ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import '@angular/material/prebuilt-themes/azure-blue.css';
+
+:root {
+  --hpp-bg: #f4f8fc;
+  --hpp-surface: #ffffff;
+  --hpp-border: #e3edf7;
+  --hpp-text: #1f2937;
+  --hpp-muted: #64748b;
+  --hpp-primary: #1565c0;
+}
+
+.dark {
+  --hpp-bg: #0f172a;
+  --hpp-surface: #1e293b;
+  --hpp-border: #334155;
+  --hpp-text: #f1f5f9;
+  --hpp-muted: #94a3b8;
+  --hpp-primary: #60a5fa;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, Roboto, 'Helvetica Neue', sans-serif;
+  background: var(--hpp-bg);
+  color: var(--hpp-text);
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.snackbar-success {
+  --mdc-snackbar-container-color: #2e7d32;
+}
+
+.snackbar-error {
+  --mdc-snackbar-container-color: #c62828;
+}
+
+/* ============================================================================
+   Angular Material + Tailwind Compatibility Layer
+   
+   PHILOSOPHY: Let MDC handle form field rendering naturally.
+   Only override when there's a TRUE conflict between Tailwind and Material.
+   
+   ANGULAR MATERIAL 21 FIX:
+   - The notch element has borderRight/borderLeft in Angular 21 MDC
+   - These borders create the vertical line artifact between label and input
+   - We remove them to restore clean outline rendering
+   ============================================================================ */
+
+/* 
+   Form field container - only set width, let MDC handle sizing
+   The margin-bottom spacing is for form layout, not for fixing the border issue
+*/
+.mat-mdc-form-field {
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+/*
+   Form input text wrapper - ensure it doesn't have conflicting background
+   (Tailwind's preflight might set this, so we normalize it)
+*/
+.mat-mdc-text-field-wrapper {
+  background-color: transparent;
+}
+
+/*
+   Input element inside Material form field - ensure Tailwind's input styles
+   don't interfere with Material's outline rendering
+*/
+.mat-mdc-form-field input,
+.mat-mdc-form-field textarea {
+  /* Reset Tailwind's input sizing if needed */
+  box-sizing: border-box;
+}
+
+/*
+   Angular Material 21 MDC: Remove notch side borders
+   The notch element in Angular 21 has borderRight/borderLeft that create
+   the vertical line artifact. Only the outline border (top/bottom) are needed.
+*/
+.mdc-notched-outline__notch {
+  border-left: none !important;
+  border-right: none !important;
+}
+
+/* =========================
+   Shared Components
+   ========================= */
+
+@layer components {
+  .hpp-card {
+    @apply rounded-2xl border border-medical-border bg-white shadow-card dark:border-slate-700 dark:bg-slate-800;
+  }
+
+  .hpp-stat-card {
+    @apply hpp-card flex items-center gap-4 p-5 transition hover:-translate-y-0.5 hover:shadow-lg;
+  }
+
+  .hpp-page-title {
+    @apply text-2xl font-bold text-primary-600 dark:text-primary-500;
+  }
+}

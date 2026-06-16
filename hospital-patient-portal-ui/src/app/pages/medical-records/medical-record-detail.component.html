@@ -1,0 +1,118 @@
+@if (record(); as r) {
+  <div class="page-header">
+    <div>
+      <a mat-button routerLink="/medical-records">
+        <mat-icon>arrow_back</mat-icon>
+        Back to Records
+      </a>
+      <h1>{{ r.diseaseName }}</h1>
+      <p class="subtitle">{{ r.patientName }} · {{ r.doctorName }} ({{ r.doctorSpecialty }})</p>
+    </div>
+    @if (auth.canManageMedicalRecords()) {
+      <div class="actions">
+        <a mat-stroked-button [routerLink]="['/medical-records', r.id, 'edit']">
+          <mat-icon>edit</mat-icon>
+          Edit
+        </a>
+        <a mat-flat-button color="primary" [routerLink]="['/medical-records', r.id, 'prescriptions']">
+          <mat-icon>medication</mat-icon>
+          Prescriptions
+        </a>
+        <a mat-flat-button color="accent" [routerLink]="['/medical-records', r.id, 'lab-results']">
+          <mat-icon>science</mat-icon>
+          Lab Results
+        </a>
+      </div>
+    }
+  </div>
+
+  <div class="grid">
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>Clinical Details</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <dl>
+          <dt>Symptoms</dt>
+          <dd>{{ r.symptoms }}</dd>
+          <dt>Diagnosis</dt>
+          <dd>{{ r.diagnosis }}</dd>
+          <dt>Treatment Plan</dt>
+          <dd>{{ r.treatmentPlan }}</dd>
+          @if (r.notes) {
+            <dt>Notes</dt>
+            <dd>{{ r.notes }}</dd>
+          }
+          <dt>Created</dt>
+          <dd>{{ r.createdAt | date: 'medium' }}</dd>
+          <dt>Last Updated</dt>
+          <dd>{{ r.updatedAt | date: 'medium' }}</dd>
+        </dl>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>Prescriptions</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        @if (r.prescriptions.length === 0) {
+          <p class="empty">No prescriptions yet.</p>
+        } @else {
+          <table mat-table [dataSource]="r.prescriptions">
+            <ng-container matColumnDef="medicineName">
+              <th mat-header-cell *matHeaderCellDef>Medicine</th>
+              <td mat-cell *matCellDef="let row">{{ row.medicineName }}</td>
+            </ng-container>
+            <ng-container matColumnDef="dosage">
+              <th mat-header-cell *matHeaderCellDef>Dosage</th>
+              <td mat-cell *matCellDef="let row">{{ row.dosage }}</td>
+            </ng-container>
+            <ng-container matColumnDef="frequency">
+              <th mat-header-cell *matHeaderCellDef>Frequency</th>
+              <td mat-cell *matCellDef="let row">{{ row.frequency }}</td>
+            </ng-container>
+            <ng-container matColumnDef="duration">
+              <th mat-header-cell *matHeaderCellDef>Duration</th>
+              <td mat-cell *matCellDef="let row">{{ row.duration }}</td>
+            </ng-container>
+            <tr mat-header-row *matHeaderRowDef="prescriptionColumns"></tr>
+            <tr mat-row *matRowDef="let row; columns: prescriptionColumns"></tr>
+          </table>
+        }
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>Lab Results</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        @if (r.labResults.length === 0) {
+          <p class="empty">No lab results yet.</p>
+        } @else {
+          <table mat-table [dataSource]="r.labResults">
+            <ng-container matColumnDef="testName">
+              <th mat-header-cell *matHeaderCellDef>Test</th>
+              <td mat-cell *matCellDef="let row">{{ row.testName }}</td>
+            </ng-container>
+            <ng-container matColumnDef="result">
+              <th mat-header-cell *matHeaderCellDef>Result</th>
+              <td mat-cell *matCellDef="let row">{{ row.result }}</td>
+            </ng-container>
+            <ng-container matColumnDef="referenceRange">
+              <th mat-header-cell *matHeaderCellDef>Reference</th>
+              <td mat-cell *matCellDef="let row">{{ row.referenceRange }}</td>
+            </ng-container>
+            <ng-container matColumnDef="testDate">
+              <th mat-header-cell *matHeaderCellDef>Date</th>
+              <td mat-cell *matCellDef="let row">{{ row.testDate | date: 'mediumDate' }}</td>
+            </ng-container>
+            <tr mat-header-row *matHeaderRowDef="labColumns"></tr>
+            <tr mat-row *matRowDef="let row; columns: labColumns"></tr>
+          </table>
+        }
+      </mat-card-content>
+    </mat-card>
+  </div>
+}

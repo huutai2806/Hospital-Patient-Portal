@@ -1,0 +1,65 @@
+.page-header {
+  margin-bottom: 1.5rem;
+
+  h1 {
+    margin: 0;
+    color: #1565c0;
+  }
+
+  .subtitle {
+    margin: 0.25rem 0 0;
+    color: #546e7a;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 0.5rem 1rem;
+  margin: 0;
+
+  dt {
+    font-weight: 600;
+    color: #546e7a;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+.disease-list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.empty {
+  color: #78909c;
+  margin: 0;
+}
+
+table {
+  width: 100%;
+}
+
+.status-badge {
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+
+  &.pending { background: #fff3e0; color: #e65100; }
+  &.approved { background: #e8f5e9; color: #2e7d32; }
+  &.rejected { background: #ffebee; color: #c62828; }
+  &.cancelled { background: #eceff1; color: #546e7a; }
+}

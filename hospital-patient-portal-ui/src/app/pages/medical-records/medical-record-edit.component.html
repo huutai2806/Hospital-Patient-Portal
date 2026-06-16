@@ -1,0 +1,38 @@
+<mat-card class="form-card">
+  <mat-card-header>
+    <mat-card-title>Edit Medical Record</mat-card-title>
+    <mat-card-subtitle>Update clinical information</mat-card-subtitle>
+  </mat-card-header>
+  <mat-card-content>
+    <form [formGroup]="form" (ngSubmit)="submit()">
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Disease Name</mat-label>
+        <input matInput formControlName="diseaseName" />
+      </mat-form-field>
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Symptoms</mat-label>
+        <textarea matInput rows="3" formControlName="symptoms"></textarea>
+      </mat-form-field>
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Diagnosis</mat-label>
+        <textarea matInput rows="3" formControlName="diagnosis"></textarea>
+      </mat-form-field>
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Treatment Plan</mat-label>
+        <textarea matInput rows="3" formControlName="treatmentPlan"></textarea>
+      </mat-form-field>
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Notes</mat-label>
+        <textarea matInput rows="2" formControlName="notes"></textarea>
+      </mat-form-field>
+      <div class="actions">
+        <button mat-flat-button color="primary" type="submit" [disabled]="form.invalid || loading()">
+          Save Changes
+        </button>
+        <button mat-button type="button" (click)="router.navigate(['/medical-records', recordId()])">
+          Cancel
+        </button>
+      </div>
+    </form>
+  </mat-card-content>
+</mat-card>
